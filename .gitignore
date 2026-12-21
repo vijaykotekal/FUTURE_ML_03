@@ -1,0 +1,42 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python Cache & Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment & Secrets
+.env
+*.pem
+*.key
+
+# Local Databases (may contain candidate records)
+*.db
+*.sqlite
+*.sqlite3
+data/backups/
+
+# Uploaded Resumes & Private Candidate Data
+data/uploads/*
+!data/uploads/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Large External Datasets (do not commit to Git)
+data/datasets/*
+!data/datasets/.gitkeep
+*.pdf
+
+# OS & Editor Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

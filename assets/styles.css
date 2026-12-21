@@ -1,0 +1,166 @@
+/* HireSense AI – Clean Modern SaaS Recruitment Theme (Light Base) */
+
+:root {
+    --hs-primary: #2563eb;
+    --hs-primary-dark: #1d4ed8;
+    --hs-accent: #0f766e;
+    --hs-bg: #f8fafc;
+    --hs-surface: #ffffff;
+    --hs-border: #cbd5e1;
+    --hs-text: #0f172a;
+    --hs-muted: #475569;
+}
+
+.stApp {
+    background-color: var(--hs-bg);
+    color: var(--hs-text);
+}
+
+/* Top Streamlit Header Bar — match light theme cleanly */
+header[data-testid="stHeader"] {
+    background-color: #ffffff !important;
+    border-bottom: 1px solid #e2e8f0;
+    color: #0f172a !important;
+}
+header[data-testid="stHeader"] * {
+    color: #0f172a !important;
+}
+
+/* High-contrast Labels & Headings */
+label,
+div[data-testid="stWidgetLabel"] p,
+div[data-testid="stMarkdownContainer"] h1,
+div[data-testid="stMarkdownContainer"] h2,
+div[data-testid="stMarkdownContainer"] h3,
+div[data-testid="stMarkdownContainer"] h4 {
+    color: #0f172a !important;
+}
+
+/* Clean Light Form Inputs */
+input, textarea {
+    background-color: #ffffff !important;
+    color: #0f172a !important;
+    border-color: #cbd5e1 !important;
+}
+div[data-baseweb="input"],
+div[data-baseweb="select"] > div {
+    background-color: #ffffff !important;
+    color: #0f172a !important;
+    border-color: #cbd5e1 !important;
+}
+
+/* Primary Buttons in Brand Blue */
+button[kind="primary"],
+div.stFormSubmitButton > button {
+    background-color: #2563eb !important;
+    border-color: #2563eb !important;
+    color: #ffffff !important;
+    font-weight: 600;
+}
+button[kind="primary"]:hover,
+div.stFormSubmitButton > button:hover {
+    background-color: #1d4ed8 !important;
+    border-color: #1d4ed8 !important;
+}
+
+/* Header Banner */
+.hs-hero {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #2563eb 100%);
+    color: #ffffff;
+    padding: 1.4rem 1.8rem;
+    border-radius: 14px;
+    margin-bottom: 1.25rem;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.10);
+}
+.hs-hero h1 {
+    font-size: 1.65rem;
+    font-weight: 700;
+    margin: 0 0 0.25rem 0;
+    color: #ffffff !important;
+    letter-spacing: -0.02em;
+}
+.hs-hero p {
+    margin: 0;
+    font-size: 0.94rem;
+    color: #dbeafe !important;
+}
+
+/* KPI Metric Card */
+.hs-kpi-card {
+    background: var(--hs-surface);
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 1rem 1.1rem;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    height: 100%;
+}
+.hs-kpi-label {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--hs-muted);
+    font-weight: 600;
+    margin-bottom: 0.35rem;
+}
+.hs-kpi-value {
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: var(--hs-text);
+    line-height: 1.15;
+}
+.hs-kpi-sub {
+    font-size: 0.78rem;
+    color: var(--hs-muted);
+    margin-top: 0.25rem;
+}
+
+/* Sidebar refinement */
+section[data-testid="stSidebar"] {
+    background-color: #0f172a;
+}
+section[data-testid="stSidebar"] *,
+section[data-testid="stSidebar"] label,
+section[data-testid="stSidebar"] h1,
+section[data-testid="stSidebar"] h2,
+section[data-testid="stSidebar"] h3 {
+    color: #f1f5f9 !important;
+}
+section[data-testid="stSidebar"] .stButton button {
+    background-color: #1e293b !important;
+    border: 1px solid #334155 !important;
+    color: #f8fafc !important;
+}
+section[data-testid="stSidebar"] .stButton button:hover {
+    background-color: #2563eb !important;
+    border-color: #2563eb !important;
+}
+
+/* Subtle Footer Disclaimer */
+.hs-disclaimer {
+    background: #eff6ff;
+    border-left: 4px solid var(--hs-primary);
+    padding: 0.75rem 1rem;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    color: #1e3a8a;
+    margin-top: 0.75rem;
+}
+
+/* Compact dataframe polish */
+div[data-testid="stDataFrame"] {
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    background: #ffffff;
+}
+
+@media (max-width: 768px) {
+    .hs-hero {
+        padding: 1rem 1.1rem;
+    }
+    .hs-hero h1 {
+        font-size: 1.3rem;
+    }
+    .hs-kpi-value {
+        font-size: 1.35rem;
+    }
+}
